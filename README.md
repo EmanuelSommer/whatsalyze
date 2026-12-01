@@ -18,7 +18,8 @@ also the integration of documentation (roxygen2) and tests (testthat).
 
 ## Online Demo
 
-[*DEMO LINK*](https://esommer.shinyapps.io/whatsalyze/)
+[*DEMO
+LINK*](https://01a23175-fda9-9eb1-bd27-4349b44de041.share.connect.posit.cloud/)
 
 For local use see below!
 
@@ -54,33 +55,33 @@ For more information on the input format see `rwhatsapp::rwa_read()`.
 
 ## Current features
 
--   Overall stats
-    -   Duration in days
-    -   Longest chat streak
-    -   Percentage of days chatted
-    -   Total messages
-    -   Total words
-    -   Words per message
-    -   Total media and voicemails (only if chat is exported in german
-        as implemented with german regular expression)
-    -   Messages per day
-    -   Words per day
--   Activity visualizations
-    -   Activity by weekday
-    -   Activity by hour and weekday
--   Visualization of message and word frequencies by user
--   Visualization of the frequency of conversation starters by user
-    (after at least 5 days)
--   Visualization of the frequency of the last man standing ;) (how
-    often one wrote the last message before a conversation break of at
-    least 4 days)
--   Visualization of time vs messages sent per day (also by user)
--   Density plots (Gaussian kernel variable bandwidth) of words and
-    emojis per message by user respectively
--   Boxplot of words and emojis per message by user respectively
--   Visualization of the top 10 emojis used by user
--   Compare key chat metrics (overall stats) from **multiple** chats in
-    a tabular fashion
+- Overall stats
+  - Duration in days
+  - Longest chat streak
+  - Percentage of days chatted
+  - Total messages
+  - Total words
+  - Words per message
+  - Total media and voicemails (only if chat is exported in german as
+    implemented with german regular expression)
+  - Messages per day
+  - Words per day
+- Activity visualizations
+  - Activity by weekday
+  - Activity by hour and weekday
+- Visualization of message and word frequencies by user
+- Visualization of the frequency of conversation starters by user (after
+  at least 5 days)
+- Visualization of the frequency of the last man standing ;) (how often
+  one wrote the last message before a conversation break of at least 4
+  days)
+- Visualization of time vs messages sent per day (also by user)
+- Density plots (Gaussian kernel variable bandwidth) of words and emojis
+  per message by user respectively
+- Boxplot of words and emojis per message by user respectively
+- Visualization of the top 10 emojis used by user
+- Compare key chat metrics (overall stats) from **multiple** chats in a
+  tabular fashion
 
 **If you have any suggestions for improvement or issues I would really
 like to hear from you!**

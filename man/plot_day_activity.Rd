@@ -6,8 +6,7 @@
 \usage{
 plot_day_activity(
   data,
-  days = c("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday",
-    "Sunday")
+  days = c("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
 )
 }
 \arguments{

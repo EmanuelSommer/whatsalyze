@@ -24,7 +24,7 @@ It is written using the golem framework for production-grade and robust shiny ap
 
 ## Online Demo
 
-[*DEMO LINK*](https://esommer.shinyapps.io/whatsalyze/)
+[*DEMO LINK*](https://01a23175-fda9-9eb1-bd27-4349b44de041.share.connect.posit.cloud/)
 
 For local use see below!
 
